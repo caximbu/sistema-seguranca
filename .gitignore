@@ -1,0 +1,9 @@
+# Ignorar dependências (Pasta pesada)
+node_modules/
+
+# Ignorar variáveis de ambiente (Segurança)
+.env
+
+# Ignorar arquivos de log e sistema
+npm-debug.log
+.DS_Store

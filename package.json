@@ -1,0 +1,15 @@
+{
+  "name": "oauth-jwt-demo",
+  "version": "1.0.0",
+  "description": "Exemplo didático de API com Autenticação JWT e OAuth 2.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0"
+  }
+}
